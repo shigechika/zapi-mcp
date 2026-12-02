@@ -1,5 +1,12 @@
 # Changelog
 
+## [0.15.1](https://github.com/shigechika/zapi-mcp/compare/v0.15.0...v0.15.1) (2026-12-02)
+
+
+### Bug Fixes
+
+* sync the smoke-test engine ([#102](https://github.com/shigechika/zapi-mcp/issues/102)) ([ea7b58a](https://github.com/shigechika/zapi-mcp/commit/ea7b58a2daf8b0b257e30f3d9b7a101d8a295830))
+
 ## [0.15.0](https://github.com/shigechika/zapi-mcp/compare/v0.14.0...v0.15.0) (2026-11-14)
 
 
